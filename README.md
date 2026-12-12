@@ -1,4 +1,4 @@
-# Hi, I'm MD. Abu Bakar Chiddik 👋
+# Hi, I'm MD. ABU BAKAR CHIDDIK JAHID👋
 
 Civil Engineering student at **BUET, Dhaka**. I build free, open-source tools for students and engineers in Bangladesh.
 

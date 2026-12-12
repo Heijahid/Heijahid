@@ -15,3 +15,7 @@ All tools: https://heijahid.github.io/
 
 ## Tools I use
 `C` `C++` `MATLAB` `R` `AutoCAD` `Python` `JavaScript` `Git`
+## Contact
+- Email: 2204124@ce.buet.ac.bd
+- instagram:Heijahid
+- GitHub: [@Heijahid](https://github.com/Heijahid)

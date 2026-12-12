@@ -1,45 +1,17 @@
-<h1 align="center">Hi there, I'm MD. ABU BAKAR CHIDDIK 👋</h1>
-<p align="center">
-  <b>Civil Engineering Student @ BUET (L3T1) | Structural & Computational Enthusiast</b>
-</p>
+# Hi, I'm MD. Abu Bakar Chiddik 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/md-abu-bakar-chiddik"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:2204124@ce.buet.ac.bd"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+Civil Engineering student at **BUET, Dhaka**. I build free, open-source tools for students and engineers in Bangladesh.
 
----
+## Featured projects
+- 🏗️ [BNBC 2020 Seismic Calculator](https://github.com/Heijahid/bnbc-seismic-calculator): equivalent static base shear (unofficial learning aid) · [live](https://heijahid.github.io/bnbc-seismic-calculator/)
+- 📖 [BNBC 2020 Quick Lookup](https://github.com/Heijahid/bnbc-quick-lookup): seismic Z, wind speed, live loads · [live](https://heijahid.github.io/bnbc-quick-lookup/)
+- 🌧️ [Rainfall IDF](https://github.com/Heijahid/rainfall-idf): Gumbel and Log-Pearson III, IDF curves · [live](https://heijahid.github.io/rainfall-idf/)
+- 📚 [Civil Bangla Glossary](https://github.com/Heijahid/civil-bangla-glossary): open glossary of civil engineering terms (draft)
 
-### 🏛️ About Me
+## More tools
+[Beam Calculator](https://github.com/Heijahid/beam-calculator) · [Taka in Words](https://heijahid.github.io/taka-in-words/) · [CGPA Calculator](https://heijahid.github.io/cgpa-calculator/) · [Rebar Weight](https://heijahid.github.io/rebar-weight-calculator/) · [Section Properties](https://heijahid.github.io/section-properties/) · [Land Calculator](https://heijahid.github.io/bd-land-calculator/) · [Bangla Date Converter](https://heijahid.github.io/bangla-calendar/)
 
-* 🎓 Education: Undergraduate Student at Bangladesh University of Engineering and Technology (BUET) — Department of Civil Engineering (Level-3, Term-1).
-* ⚙️ Core Focus: Structural Analysis, Geotechnical Engineering, Environmental Modeling, and Transportation Systems.
-* 💻 Tech & Engineering: Integrating programming (Python, MATLAB, C++) with Civil Engineering analysis & design.
-* 🛠️ Current Goals: Exploring Finite Element Analysis (FEA), GIS mapping, and engineering design tools.
-* 💬 Ask Me About: Civil Engineering fundamentals, Structural Mechanics, and academic projects.
+All tools: https://heijahid.github.io/
 
----
-
-### 🛠️ Engineering Tools & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,matlab,autocad,git,github,vscode" />
-</p>
-
-* Engineering Software: AutoCAD, ETABS, SAP2000, ArcGIS / QGIS
-* Programming & Analysis: Python, C++, MATLAB
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Heijahid&show_icons=true&theme=tokyonight&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heijahid&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-<p align="center">
-  <i>🏗️ "Engineers turn dreams into reality through structure, math, and code."</i>
-</p>
+## Tools I use
+`C` `C++` `MATLAB` `R` `AutoCAD` `Python` `JavaScript` `Git`

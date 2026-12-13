@@ -1,21 +1,45 @@
-# Hi, I'm MD. ABU BAKAR CHIDDIK JAHID👋
+# Hi, I'm MD. ABU BAKAR CHIDDIK JAHID 👋
 
-Civil Engineering student at **BUET, Dhaka**. I build free, open-source tools for students and engineers in Bangladesh.
+Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools for students and engineers in Bangladesh: no sign-up, no ads, they run right in the browser.
 
-## Featured projects
-- 🏗️ [BNBC 2020 Seismic Calculator](https://github.com/Heijahid/bnbc-seismic-calculator): equivalent static base shear (unofficial learning aid) · [live](https://heijahid.github.io/bnbc-seismic-calculator/)
-- 📖 [BNBC 2020 Quick Lookup](https://github.com/Heijahid/bnbc-quick-lookup): seismic Z, wind speed, live loads · [live](https://heijahid.github.io/bnbc-quick-lookup/)
-- 🌧️ [Rainfall IDF](https://github.com/Heijahid/rainfall-idf): Gumbel and Log-Pearson III, IDF curves · [live](https://heijahid.github.io/rainfall-idf/)
-- 📚 [Civil Bangla Glossary](https://github.com/Heijahid/civil-bangla-glossary): open glossary of civil engineering terms (draft)
+🌐 **All tools:** [heijahid.github.io](https://heijahid.github.io/)
 
-## More tools
-[Beam Calculator](https://github.com/Heijahid/beam-calculator) · [Taka in Words](https://heijahid.github.io/taka-in-words/) · [CGPA Calculator](https://heijahid.github.io/cgpa-calculator/) · [Rebar Weight](https://heijahid.github.io/rebar-weight-calculator/) · [Section Properties](https://heijahid.github.io/section-properties/) · [Land Calculator](https://heijahid.github.io/bd-land-calculator/) · [Bangla Date Converter](https://heijahid.github.io/bangla-calendar/)
+## ⭐ Featured projects
 
-All tools: https://heijahid.github.io/
+| Tool | What it does |
+|---|---|
+| [BNBC 2020 Seismic Calculator](https://heijahid.github.io/bnbc-seismic-calculator/) | Equivalent static base shear, SDC and spectrum (unofficial) |
+| [BNBC Quick Lookup](https://heijahid.github.io/bnbc-quick-lookup/) | Seismic zone by town, wind speed, live loads, load combinations |
+| [Beam Analyzer](https://heijahid.github.io/beam-analyzer/) | Reactions, SFD, BMD and deflection for continuous beams |
+| [Truss Analyzer](https://heijahid.github.io/truss-analyzer/) | 2D truss member forces, reactions, displacements |
+| [RC Beam Checker](https://heijahid.github.io/rc-beam-checker/) | Flexure capacity, required steel, stirrups (ACI-style) |
 
-## Tools I use
+## 🏗️ More civil engineering tools
+
+- [Mohr's Circle](https://heijahid.github.io/mohrs-circle/): principal stresses and stress transformation
+- [Open Channel Flow](https://heijahid.github.io/open-channel-flow/): Manning, normal and critical depth
+- [Bearing Capacity](https://heijahid.github.io/bearing-capacity/): shallow footing capacity
+- [Rainfall IDF](https://heijahid.github.io/rainfall-idf/): frequency analysis and IDF curves
+- [Section Properties](https://heijahid.github.io/section-properties/) · [Rebar Weight](https://heijahid.github.io/rebar-weight-calculator/) · [Quantity Estimator](https://heijahid.github.io/construction-quantity-estimator/)
+- [Awesome Civil Engineering Bangladesh](https://github.com/Heijahid/awesome-civil-engineering-bangladesh): curated resource list
+
+## 🧰 Everyday tools
+
+- [Land Calculator](https://heijahid.github.io/bd-land-calculator/) (শতাংশ, কাঠা, বিঘা)
+- [Bangla Date Converter](https://heijahid.github.io/bangla-calendar/)
+- [Taka in Words](https://heijahid.github.io/taka-in-words/)
+- [CGPA Calculator](https://heijahid.github.io/cgpa-calculator/)
+
+> Engineering tools are learning aids. Always verify results against the official codes and standards before using them in design.
+
+## 🛠️ Tools I use
+
 `C` `C++` `MATLAB` `R` `AutoCAD` `Python` `JavaScript` `Git`
-## Contact
-- Email: 2204124@ce.buet.ac.bd
-- instagram:Heijahid
+
+## 📫 Contact
+
+- Email: [2204124@ce.buet.ac.bd](mailto:2204124@ce.buet.ac.bd)
 - GitHub: [@Heijahid](https://github.com/Heijahid)
+- Instagram: [@Heijahid](https://instagram.com/Heijahid)
+
+Found a bug or have an idea? Open an issue on the tool's repo. ⭐ a repo if it helped you.

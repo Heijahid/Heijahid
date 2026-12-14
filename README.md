@@ -13,6 +13,7 @@ Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools fo
 | [Beam Analyzer](https://heijahid.github.io/beam-analyzer/) | Reactions, SFD, BMD and deflection for continuous beams |
 | [Truss Analyzer](https://heijahid.github.io/truss-analyzer/) | 2D truss member forces, reactions, displacements |
 | [RC Beam Checker](https://heijahid.github.io/rc-beam-checker/) | Flexure capacity, required steel, stirrups (ACI-style) |
+| [Internet Archetype Quiz](https://github.com/Heijahid/internet-archetype-) | Five-question internet personality quiz; [live demo](https://heijahid.github.io/internet-archetype-/) |
 
 ## 🏗️ More civil engineering tools
 

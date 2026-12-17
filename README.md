@@ -21,6 +21,7 @@ Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools fo
 - [Open Channel Flow](https://heijahid.github.io/open-channel-flow/): Manning, normal and critical depth
 - [Bearing Capacity](https://heijahid.github.io/bearing-capacity/): shallow footing capacity
 - [Pond-Fill Settlement Estimator](https://github.com/Heijahid/pond-fill-settlement): consolidation settlement & preload for filled-pond plots
+- [bd-liquefaction-ml](https://github.com/Heijahid/bd-liquefaction-ml) — ML liquefaction risk screening for Bangladesh alluvial soil
 - [Rainfall IDF](https://heijahid.github.io/rainfall-idf/): frequency analysis and IDF curves
 - [Section Properties](https://heijahid.github.io/section-properties/) · [Rebar Weight](https://heijahid.github.io/rebar-weight-calculator/) · [Quantity Estimator](https://heijahid.github.io/construction-quantity-estimator/)
 - [Awesome Civil Engineering Bangladesh](https://github.com/Heijahid/awesome-civil-engineering-bangladesh): curated resource list

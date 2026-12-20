@@ -24,6 +24,7 @@ Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools fo
 - [bd-liquefaction-ml](https://github.com/Heijahid/bd-liquefaction-ml) — ML liquefaction risk screening for Bangladesh alluvial soil
 - [Dhaka Signal Timing Optimizer](https://github.com/Heijahid/dhaka-signal-timing-optimizer) — Webster signal timing for mixed traffic with PCU conversion, delay and queue simulation ([live demo](https://heijahid.github.io/dhaka-signal-timing-optimizer/))
 - [Bangladesh Arsenic Tubewell Risk Map](https://github.com/Heijahid/bd-arsenic-tubewell-risk-map) — IDW arsenic risk map from sampled tubewells with cross-validated smoothing and WHO/BD standard classes ([live demo](https://heijahid.github.io/bd-arsenic-tubewell-risk-map/))
+- [BD Soft-Storey Seismic Screen](https://github.com/Heijahid/bd-soft-storey-seismic-screen) — BNBC 2020 soft-storey seismic screening with shear-building drift, Monte Carlo uncertainty and portfolio ranking ([live demo](https://heijahid.github.io/bd-soft-storey-seismic-screen/))
 - [Rainfall IDF](https://heijahid.github.io/rainfall-idf/): frequency analysis and IDF curves
 - [Section Properties](https://heijahid.github.io/section-properties/) · [Rebar Weight](https://heijahid.github.io/rebar-weight-calculator/) · [Quantity Estimator](https://heijahid.github.io/construction-quantity-estimator/)
 - [Awesome Civil Engineering Bangladesh](https://github.com/Heijahid/awesome-civil-engineering-bangladesh): curated resource list

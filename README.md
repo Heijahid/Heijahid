@@ -42,6 +42,7 @@ Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools fo
 - [CGPA Calculator](https://heijahid.github.io/cgpa-calculator/)
 - [Lab Report Graph Maker](https://heijahid.github.io/lab-report-graph-maker/) — normal, semi-log & log-log graphs with scale, slope and equation
 - [PDF Toolkit](https://heijahid.github.io/pdf-page-extractor/) — extract, merge, split and more, no upload
+- [File & Image Converter](https://heijahid.github.io/file-image-converter/) — resize/compress images to target KB/MB, crop, OCR, CSV/JSON/Markdown/PDF/ZIP conversion, no upload or limit
 
 > Engineering tools are learning aids. Always verify results against the official codes and standards before using them in design.
 

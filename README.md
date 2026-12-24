@@ -40,6 +40,8 @@ Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools fo
 - [Bangla Date Converter](https://heijahid.github.io/bangla-calendar/)
 - [Taka in Words](https://heijahid.github.io/taka-in-words/)
 - [CGPA Calculator](https://heijahid.github.io/cgpa-calculator/)
+- [Lab Report Graph Maker](https://heijahid.github.io/lab-report-graph-maker/) — normal, semi-log & log-log graphs with scale, slope and equation
+- [PDF Toolkit](https://heijahid.github.io/pdf-page-extractor/) — extract, merge, split and more, no upload
 
 > Engineering tools are learning aids. Always verify results against the official codes and standards before using them in design.
 

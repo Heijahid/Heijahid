@@ -41,10 +41,14 @@ Civil Engineering student at **BUET**, Dhaka. I build free, open-source tools fo
 - [Civil Lab Suite](https://github.com/Heijahid/civil-lab-suite) — 15 soil, materials and hydraulics labs: readings in, calculation table, graph, result and worked sample calculation out ([live demo](https://heijahid.github.io/civil-lab-suite/))
 - [SIM Pack Bachai](https://github.com/Heijahid/sim-pack-bachai) — which SIM is fastest in your district and which data pack really costs least: Bangla tool with BTRC 4G speeds for all 64 districts, SIM speed test and pack planner ([live demo](https://heijahid.github.io/sim-pack-bachai/))
 - [BD Rebar Corrosion Life Screen](https://github.com/Heijahid/bd-rebar-corrosion-life-screen) — carbonation vs chloride ingress race to the rebar in Bangladesh RC elements, Monte Carlo remaining life and intervention ranking ([live demo](https://heijahid.github.io/bd-rebar-corrosion-life-screen/))
+- [Awesome Civil Engineering Bangladesh](https://github.com/Heijahid/awesome-civil-engineering-bangladesh) — curated civil engineering resources for Bangladesh: free tools, open-source software and Bangladesh-specific links ([live demo](https://heijahid.github.io/awesome-civil-engineering-bangladesh/))
+- [BNBC 2020 Data](https://github.com/Heijahid/bnbc-2020-data) — BNBC 2020 tables as JSON: seismic zone Z for 66 towns, basic wind speeds, site classes, live loads and load combinations ([live demo](https://heijahid.github.io/bnbc-2020-data/))
+- [Civil Bangla Glossary](https://github.com/Heijahid/civil-bangla-glossary) — open English to Bangla civil engineering glossary, about 100 draft terms across 9 categories ([live demo](https://heijahid.github.io/civil-bangla-glossary/))
+- [Beam Calculator](https://github.com/Heijahid/beam-calculator-Python-tool-) — simply supported beam reactions, shear force and bending moment diagrams for point loads and UDLs ([live demo](https://heijahid.github.io/beam-calculator-Python-tool-/))
+- [Civil Unit Converter](https://github.com/Heijahid/civil-unit-converter) — force, pressure, length, area and volume including kip, ksi, psf, kgf/cm2 and katha ([live demo](https://heijahid.github.io/civil-unit-converter/))
 - [PDF Page Extractor](https://github.com/Heijahid/pdf-page-extractor) — extract selected pages (1,3,5-8) from a PDF in your browser and download a new PDF, private/client-side, plus Python CLI ([live demo](https://heijahid.github.io/pdf-page-extractor/))
 - [Rainfall IDF](https://heijahid.github.io/rainfall-idf/): frequency analysis and IDF curves
 - [Section Properties](https://heijahid.github.io/section-properties/) · [Rebar Weight](https://heijahid.github.io/rebar-weight-calculator/) · [Quantity Estimator](https://heijahid.github.io/construction-quantity-estimator/)
-- [Awesome Civil Engineering Bangladesh](https://github.com/Heijahid/awesome-civil-engineering-bangladesh): curated resource list
 
 ## 🧰 Everyday tools
 
